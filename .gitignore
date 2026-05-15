@@ -1,0 +1,18 @@
+# Bağımlılıklar
+node_modules/
+*/node_modules/
+
+# Ortam değişkenleri (gizli bilgiler - asla yükleme!)
+.env
+backend/.env
+
+# VS Code
+.vs/
+*/.vs/
+
+# Log dosyaları
+*.log
+npm-debug.log*
+
+# Build çıktısı
+frontend/build/
